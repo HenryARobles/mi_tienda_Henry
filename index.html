@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda Musical Premium</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>🎵 Tienda Musical Online 🎵</h1>
+        <nav>
+          <button class="tablink" onclick="abrirCategoria(event, 'guitarras')">Guitarras</button>
+          <button class="tablink" onclick="abrirCategoria(event, 'bajos')">Bajos</button>
+          <button class="tablink" onclick="abrirCategoria(event, 'amplificadores')">Amplificadores</button>
+          <button class="tablink" onclick="abrirCategoria(event, 'pedales')">Pedales</button>
+        </nav>
+      
+        <!-- Botón LOGIN con ícono -->
+        <div class="login-container">
+          <button class="login-btn" onclick="mostrarFormulario()">
+            <span class="login-icon">👤</span><br>
+            LOGIN
+          </button>
+        </div>
+      </header>
+      
+
+  <main>
+    <!-- Guitarras -->
+    <section id="guitarras" class="categoria">
+      <h2 style="color: beige;">🎸 Guitarras</h2>
+      <div class="productos">
+        <div class="producto">
+          <img src="img/guitarra1.jpg" alt="Fender Stratocaster"
+               onclick="mostrarProducto('Fender Stratocaster', 'Precio: $1200', 'Cuerpo de aliso, mástil de arce, 3 pastillas single-coil, 22 trastes, sonido versátil.')">
+          <p class="nombre-producto">Fender Stratocaster</p>
+        </div>
+        <div class="producto">
+          <img src="img/guitarra2.jpg" alt="Gibson Les Paul"
+               onclick="mostrarProducto('Gibson Les Paul', 'Precio: $1500', 'Cuerpo de caoba, tapa de arce, 2 humbuckers, sustain prolongado.')">
+          <p class="nombre-producto">Gibson Les Paul</p>
+        </div>
+        <div class="producto">
+          <img src="img/guitarra3.jpg" alt="Ibanez RG"
+               onclick="mostrarProducto('Ibanez RG', 'Precio: $900', 'Mástil rápido Wizard, puente flotante, 24 trastes, ideal para metal.')">
+          <p class="nombre-producto">Ibanez RG</p>
+        </div>
+        <div class="producto">
+          <img src="img/guitarra4.jpg" alt="Yamaha Pacifica"
+               onclick="mostrarProducto('Yamaha Pacifica', 'Precio: $700', 'Configuración HSS, versátil y económica.')">
+          <p class="nombre-producto">Yamaha Pacifica</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bajos -->
+    <section id="bajos" class="categoria" style="display:none">
+      <h2 style="color: aqua;">🎸 Bajos</h2>
+      <div class="productos">
+        <div class="producto">
+          <img src="img/bajo1.jpg" alt="Fender Jazz Bass"
+               onclick="mostrarProducto('Fender Jazz Bass', 'Precio: $1100', 'Cuerpo de aliso, mástil de arce, 2 pastillas single-coil.')">
+          <p class="nombre-producto">Fender Jazz Bass</p>
+        </div>
+        <div class="producto">
+          <img src="img/bajo2.jpg" alt="MusicMan StingRay"
+               onclick="mostrarProducto('MusicMan StingRay', 'Precio: $1400', 'Humbucker activo, ecualizador de 3 bandas.')">
+          <p class="nombre-producto">MusicMan StingRay</p>
+        </div>
+        <div class="producto">
+          <img src="img/bajo3.jpg" alt="Ibanez SR"
+               onclick="mostrarProducto('Ibanez SR', 'Precio: $950', 'Mástil delgado, pastillas Bartolini.')">
+          <p class="nombre-producto">Ibanez SR</p>
+        </div>
+        <div class="producto">
+          <img src="img/bajo4.jpg" alt="Mayones Ori Enji 5 Metallic Gunmetal Grey Matte"
+               onclick="mostrarProducto('Mayones Ori Enji 5 Metallic Gunmetal Grey Matte', 'Precio: $8000', 'Construcción sólida, sonido cálido.')">
+          <p class="nombre-producto">Mayones Ori Enji 5</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Amplificadores -->
+    <section id="amplificadores" class="categoria" style="display:none">
+      <h2 style="color: burlywood;">🔊 Amplificadores Valvulares Premium</h2>
+      <div class="productos">
+        <div class="producto">
+          <img src="img/ampli1.jpg" alt="Bad Cat Black Cat"
+               onclick="mostrarProducto('Bad Cat Black Cat', 'Precio: $2500', 'Combo valvular de 30W, válvulas EL84, dos canales, sonido boutique.')">
+          <p class="nombre-producto">Bad Cat Black Cat</p>
+        </div>
+        <div class="producto">
+          <img src="img/ampli2.jpg" alt="Two Rock Studio Signature"
+               onclick="mostrarProducto('Two Rock Studio Signature', 'Precio: $3200', 'Cabezal valvular de 35W, válvulas 6L6, sonido cristalino.')">
+          <p class="nombre-producto">Two Rock Studio Signature</p>
+        </div>
+        <div class="producto">
+          <img src="img/ampli3.jpg" alt="Fender Twin Reverb"
+               onclick="mostrarProducto('Fender Twin Reverb', 'Precio: $1800', 'Combo valvular de 85W, válvulas 6L6, reverb y vibrato integrados.')">
+          <p class="nombre-producto">Fender Twin Reverb</p>
+        </div>
+        <div class="producto">
+          <img src="img/ampli4.jpg" alt="Mesa Boogie Mark V"
+               onclick="mostrarProducto('Mesa Boogie Mark V', 'Precio: $3500', 'Cabezal valvular multicanal, 90W, válvulas EL34/6L6, versatilidad extrema.')">
+          <p class="nombre-producto">Mesa Boogie Mark V</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pedales -->
+    <section id="pedales" class="categoria" style="display:none">
+      <h2 style="color: beige;">🎛️ Pedales</h2>
+      <div class="productos">
+        <div class="producto">
+          <img src="img/pedal1.jpg" alt="Boss DS-1"
+               onclick="mostrarProducto('Boss DS-1 Distortion', 'Precio: $100', 'Distorsión clásica, sonido agresivo.')">
+          <p class="nombre-producto">Boss DS-1</p>
+        </div>
+        <div class="producto">
+          <img src="img/pedal2.jpg" alt="Electro-Harmonix Big Muff"
+               onclick="mostrarProducto('Electro-Harmonix Big Muff', 'Precio: $120', 'Fuzz potente, sustain infinito.')">
+          <p class="nombre-producto">Electro-Harmonix Big Muff</p>
+        </div>
+        <div class="producto">
+          <img src="img/pedal3.jpg" alt="MXR Phase 90"
+               onclick="mostrarProducto('MXR Phase 90', 'Precio: $90', 'Efecto phaser cálido.')">
+          <p class="nombre-producto">MXR Phase 90</p>
+        </div>
+        <div class="producto">
+          <img src="img/pedal4.jpg" alt="keeley halo"
+               onclick="mostrarProducto('Keeley Halo Echo Delay', 'Precio: $400', 'Delay digital, múltiples modos, looper integrado.')">
+          <p class="nombre-producto">Keeley Halo Echo Delay</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de producto -->
+  <div id="modalProducto" class="modal">
+    <div class="modal-contenido">
+      <span class="cerrar" onclick="cerrarModal()">&times;</span>
+      <h3 id="productoTitulo"></h3>
+      <p id="productoPrecio"></p>
+      <p id="productoCaracteristicas"></p>
+    </div>
+  </div>
+
+  <!-- Formulario de registro / LOGIN -->
+<div id="formulario" class="modal">
+    <div class="modal-contenido">
+      <span class="cerrar" onclick="cerrarModal()">&times;</span>
+      <h3>LOGIN</h3>
+      <form onsubmit="registrarDatos(event)">
+        <label for="nombre">Nombre Completo:</label><br>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+  
+        <label for="correo">Correo Electrónico:</label><br>
+        <input type="email" id="correo" name="correo" required><br><br>
+  
+        <button type="submit">Ingresar</button>
+      </form>
+    </div>
+  </div>
+  

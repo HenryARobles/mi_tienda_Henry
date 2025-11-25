@@ -1,0 +1,132 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #1a1919;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    position: relative; /* permite posicionar elementos dentro */
+  }
+  
+  .login-container {
+    position: absolute;
+    top: 15px;
+    right: 20px; /* mueve el botón a la derecha */
+  }
+  
+  .login-btn {
+    background: #444;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    padding: 8px 15px;
+    border-radius: 8px;
+    text-align: center;
+  }
+  
+  .login-btn:hover {
+    background: #666;
+  }
+  
+  .login-icon {
+    font-size: 20px; /* tamaño del ícono 👤 */
+    display: block;
+  }
+  
+
+nav button {
+  margin: 5px;
+  padding: 10px 20px;
+  background: #444;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px; /* esquinas redondeadas */
+}
+
+nav button:hover {
+  background: #666;
+}
+
+.productos {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+
+.producto {
+  text-align: center;
+  margin: 10px;
+}
+
+.producto img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover; /* evita deformaciones */
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.producto img:hover {
+  transform: scale(1.1);
+}
+
+.nombre-producto {
+  color: yellow;       /* texto en amarillo */
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999; /* 🔹 asegura que esté encima de todo */
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.7);
+  }
+  
+  .modal-contenido {
+    background: #fff;
+    margin: 10% auto;
+    padding: 20px;
+    width: 300px; /* tamaño más compacto */
+    text-align: center;
+    border-radius: 8px;
+  }
+  
+  .modal-contenido input {
+    width: 90%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .modal-contenido button {
+    background: #444;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .modal-contenido button:hover {
+    background: #666;
+  }
+  
+  .cerrar {
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+  }
+  
